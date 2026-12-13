@@ -1,0 +1,4 @@
+[1;34m[*][0m Logging this run to /home/claude/jarvis-build/jarvis-home/logs/phase1_environment.log
+[1;34m[*][0m Installing Ollama (official Linux install script)...
+curl: (22) The requested URL returned error: 403
+[1;31m[x][0m Phase 1 failed on line 49. See /home/claude/jarvis-build/jarvis-home/logs/phase1_environment.log for the full trace. Re-run after fixing — already-done steps are skipped.

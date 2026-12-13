@@ -1,0 +1,56 @@
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+Usage: jarvis [OPTIONS] [COMMAND] [ARGS]...
+
+  OpenJarvis — modular AI assistant backend
+
+Options:
+  --version     Show the version and exit.
+  --verbose     Enable debug logging
+  --quiet       Suppress non-error output
+  --pick-model  Bare ``jarvis``: force interactive model list (overrides
+                JARVIS_SKIP_MODEL_PICK).
+  --help        Show this message and exit.
+
+Commands:
+  add                  Add an MCP server configuration.
+  agents               Manage persistent agents — create, inspect, chat,...
+  ask                  Ask Jarvis a question.
+  bench                Run inference benchmarks.
+  channel              Manage messaging channels.
+  channels             Manage messaging channels (iMessage/SMS via...
+  chat                 Start an interactive multi-turn chat session.
+  compose              Compose, run, benchmark, and deploy OpenJarvis...
+  config               Inspect configuration — show loaded settings,...
+  connect              Manage data source connections (Gmail, Obsidian,...
+  deep-research-setup  Auto-detect local data sources, ingest, and launch...
+  digest               Display and play the morning digest.
+  doctor               Run diagnostic checks on your OpenJarvis...
+  eval                 Evaluation framework — benchmark models, agents,...
+  feedback             Trace feedback management.
+  gateway              Manage the OpenJarvis multi-channel gateway.
+  gui                  Start the browser-based graphical mode in the...
+  host                 Download (if needed) and serve a model locally.
+  init                 Detect hardware and generate...
+  memory               Manage the memory store.
+  mine                 Configure and run Pearl mining.
+  model                Manage language models.
+  operators            Manage operators — persistent, scheduled...
+  optimize             LLM-driven configuration optimization.
+  pearl                Access Pearl node, wallet, and RPC tools.
+  quickstart           Guided 5-step setup for new users.
+  registry             Inspect registered components — list registries,...
+  research             Auto-detect local data sources, ingest, and launch...
+  restart              Restart the OpenJarvis server daemon.
+  scan                 Audit your environment for privacy and security...
+  scheduler            Manage scheduled tasks.
+  self-update          Upgrade OpenJarvis to the latest release.
+  serve                Start the OpenAI-compatible API server.
+  skill                Manage reusable skills.
+  start                Start the OpenJarvis server as a background daemon.
+  status               Show status of the OpenJarvis server daemon.
+  stop                 Stop the running OpenJarvis server daemon.
+  telemetry            Query and manage inference telemetry data.
+  tool                 Manage tools — list, inspect.
+  tunnel               Start a Cloudflare tunnel or manage config.
+  vault                Manage encrypted credentials.
+  workflow             Manage workflows — list, run, status.
